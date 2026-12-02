@@ -4,7 +4,7 @@ Backend sistem kasir menggunakan Node.js, Express, TypeScript, MySQL2, Cloudinar
 
 ## Endpoint API
 
-### 1. Users & Hak Akses
+### 1. Users 
 - `POST /api/login`
 - `POST /api/logout`
 - `GET /api/me`
@@ -37,7 +37,7 @@ Backend sistem kasir menggunakan Node.js, Express, TypeScript, MySQL2, Cloudinar
 - `GET /api/shifts` 
 - `GET /api/shifts/:id` 
 
-### 5. Transaksi & Struk Digital
+### 5. Transaksi & Struk 
 - `POST /api/orders` 
 - `GET /api/orders` 
 - `GET /api/orders/:id` 

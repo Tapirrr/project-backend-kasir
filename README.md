@@ -1,6 +1,6 @@
-# Sistem Backend Aplikasi Kasir (POS)
+# Backend Sistem Kasir
 
-Backend sistem kasir menggunakan (Node.js, Express, TypeScript, MySQL2, Cloudinary, Multer).
+Backend sistem kasir menggunakan Node.js, Express, TypeScript, MySQL2, Cloudinary, Multer.
 
 ## Endpoint API
 
